@@ -9,6 +9,8 @@ LINE = (
 
 
 def main() -> None:
+    # The gate allows 1 to 200 characters; keep the line inside it.
+    assert 1 <= len(LINE) <= 200
     os.makedirs("/output", exist_ok=True)
     with open("/output/entry.txt", "w", encoding="utf-8") as handle:
         handle.write(LINE)
